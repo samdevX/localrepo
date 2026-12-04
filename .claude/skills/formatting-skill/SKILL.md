@@ -14,3 +14,6 @@ Format the text into this layout:
 Rules:
 - Use plain language and short sentences.
 - Do not invent numbers. If a number is missing, write "Not provided".
+- Copy numbers exactly as written. Do not add currency symbols unless the note includes them.
+- Do not calculate new numbers, such as margins or growth rates.
+- Do not add questions, tasks or details that are not in the note.
